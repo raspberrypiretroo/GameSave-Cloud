@@ -1,4 +1,4 @@
-# GameSave Cloud — Windows 0.1.0
+# GameSave Cloud — Windows 0.1.1
 
 Aplicación independiente de EmuSync. Biblioteca, búsqueda de guardados con Ludusavi,
 carátulas Steam/SteamGridDB, sincronización de carpetas por Dropbox y actualizaciones.
@@ -62,3 +62,10 @@ Las pruebas usan Dropbox simulado; la conexión real debe verificarse con una cu
 
 La base de datos de Ludusavi se descarga del repositorio de mtkennerly/ludusavi-manifest.
 No se incluye una copia de la base ni carátulas de terceros.
+
+## Novedades 0.1.1
+- Inicio con fondo panorámico, carátulas grandes e indicadores de sincronización.
+- Selector SteamGridDB desde Inicio o Partidas: carátulas verticales, fondos e importación local.
+- Ajustes: enlace a la clave API y comprobación de credenciales; se conserva en la configuración local durante las actualizaciones.
+- Copiar ruta de guardado y abrir carpeta desde Partidas.
+- El formato de partidas y las credenciales de Dropbox no cambian.
